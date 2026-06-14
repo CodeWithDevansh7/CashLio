@@ -68,48 +68,63 @@ export function LandingContent() {
                 </div>
             </section>
 
-            {/* Mission */}
+            {/* Section 1 - Our Mission */} 
             <section className="py-24 bg-white border-y border-slate-100">
+                 <div className="max-w-7xl mx-auto px-6">
+                    <div className="text-center max-w-3xl mx-auto mb-16"> 
+                        <h2 className="text-3xl lg:text-4xl font-bold mb-6 text-slate-900">Your Path to Financial Clarity</h2> 
+                        <p className="text-slate-600 text-lg">Cashlio is designed to replace chaotic spreadsheets and confusing bank apps with an elegant, focused experience that builds lasting savings habits.</p> 
+                    </div> 
+                    <div className="grid md:grid-cols-3 gap-8"> 
+                        <MissionCard icon={<TrendingUp />} title="Smart Tracking" description="Automatically categorize expenses and watch your spending habits map out in real-time." delay={0.1} />
+                        <MissionCard icon={<PieChart />} title="Effortless Budgeting" description="Set custom limits for dining, shopping, and bills. We'll alert you before you cross the line." delay={0.2} /> 
+                        <MissionCard icon={<CheckCircle2 />} title="Automated Savings" description="Discover hidden money in your routine and seamlessly divert it toward your financial goals." delay={0.3} /> 
+                    </div> 
+                </div> 
+            </section>
+
+            {/* Section 2 - Impact */}
+            <section className="py-24 relative overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-br from-slate-900 to-slate-800 -z-20" />
+                <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 -z-10 mix-blend-overlay" />
+
                 <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center max-w-3xl mx-auto mb-16">
-                        <h2 className="text-3xl lg:text-4xl font-bold mb-6 text-slate-900">
-                            Your Path to Financial Clarity
-                        </h2>
-                        <p className="text-slate-600 text-lg">
-                            Cashlio is designed to replace chaotic spreadsheets
-                            and confusing bank apps with an elegant, focused
-                            experience.
-                        </p>
-                    </div>
+                    <div className="grid md:grid-cols-3 gap-12 text-center divide-y md:divide-y-0 md:divide-x divide-slate-700/50">
+                    <StatCounter
+                        target="50,000+"
+                        label="Active Users Managing Wealth"
+                        delay={0.1}
+                    />
 
-                    <div className="grid md:grid-cols-3 gap-8">
-                        <MissionCard
-                            icon={<TrendingUp />}
-                            title="Smart Tracking"
-                            description="Automatically categorize expenses and watch spending habits map out in real-time."
-                            delay={0.1}
-                        />
+                    <StatCounter
+                        target="₹12 Cr+"
+                        label="Total Expenses Tracked"
+                        delay={0.2}
+                    />
 
-                        <MissionCard
-                            icon={<PieChart />}
-                            title="Effortless Budgeting"
-                            description="Set custom limits and receive alerts before crossing them."
-                            delay={0.2}
-                        />
-
-                        <MissionCard
-                            icon={<CheckCircle2 />}
-                            title="Automated Savings"
-                            description="Discover hidden money in your routine and divert it toward your goals."
-                            delay={0.3}
-                        />
+                    <StatCounter
+                        target="35%"
+                        label="Average Savings Increase"
+                        delay={0.3}
+                    />
                     </div>
                 </div>
             </section>
 
-            {/* Keep the remaining sections exactly as they are now */}
-            {/* Stats */}
-            {/* Features */}
+            {/* Section 3 - Why Choose Cashlio */} 
+            <section className="py-24 px-6 max-w-7xl mx-auto"> 
+                <div className="mb-16"> 
+                    <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-slate-900">Built for modern finance.</h2> 
+                    <p className="text-slate-600 text-lg">Everything you need, nothing you don't.</p> 
+                </div> 
+                <div className="grid md:grid-cols-2 gap-6"> 
+                    <FeatureCard icon={<BarChart3 size={24} />} title="Visual Analytics" description="Beautiful, interactive charts that turn your raw transaction data into understandable insights at a glance." /> 
+                    <FeatureCard icon={<Mic size={24} />} title="Voice-Powered Tracking" description="Skip the complex menus. Just speak naturally to log expenses, check balances, or analyze spending habits in local languages." /> 
+                    <FeatureCard icon={<ShieldCheck size={24} />} title="Secure Cloud Sync" description="Your data is encrypted with bank-grade security and synced seamlessly across all your devices in real-time." /> 
+                    <FeatureCard icon={<Smartphone size={24} />} title="Monthly Reports" description="Receive beautifully formatted PDF reports summarizing your financial health directly to your inbox every 1st of the month." /> 
+                </div> 
+            </section>
+
             {/* Modal */}
 
             {modalOpen && (
