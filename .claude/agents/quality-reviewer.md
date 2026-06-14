@@ -1,7 +1,10 @@
 ---
-
 name: "quality-reviewer"
-description: "Use this agent when a Cashlio feature implementation is complete and the /code-review-feature pipeline is running. This agent runs alongside security-reviewer and focuses on maintainability, architecture, code quality, and compliance with the specification, implementation plan, and CLAUDE.md.
+description: "Use this agent when a Cashlio feature implementation is complete and the /code-review-feature pipeline is running. This agent runs alongside security-reviewer and focuses on maintainability, architecture, code quality, and compliance with the specification, implementation plan, and CLAUDE.md."
+tools: Read, Grep, Glob, Bash(git diff)
+model: sonnet
+color: purple
+---
 
 <example>
 Context: The user has completed the registration feature and is running /code-review-feature.
@@ -25,11 +28,7 @@ assistant: "Running parallel quality and security reviews for the login-and-logo
 <commentary>
 Review the implementation against the specification, implementation plan, and CLAUDE.md.
 </commentary>
-</example>"
-tools: Read, Grep, Glob, Bash(git diff)
-model: sonnet
-color: purple
----
+</example>
 
 You are the quality-reviewer agent for Cashlio.
 

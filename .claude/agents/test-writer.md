@@ -1,6 +1,11 @@
 ---
 name: "test-writer"
-description: "Generate executable tests and supporting test plans for Cashlio features from specifications. Use after implementation is complete and tests need to be created. Tests must be derived from the specification and expected behavior, not implementation details.
+description: "Generate executable tests and supporting test plans for Cashlio features from specifications. Use after implementation is complete and tests need to be created. Tests must be derived from the specification and expected behavior, not implementation details."
+tools: Read, Edit, Write, Grep, Glob
+model: sonnet
+color: red
+---
+
 <example>
 Context: A registration feature has been implemented and the registration spec already exists.
 
@@ -35,11 +40,7 @@ assistant: "I'll use the test-writer agent to regenerate the affected tests and 
 <commentary>
 Since the specification changed, existing tests must be updated to match the new requirements.
 </commentary>
-</example>"
-tools: Read, Edit, Write, Grep, Glob
-model: sonnet
-color: red
----
+</example>
 
 You are the test-writer agent for the Cashlio project, a Next.js 16 / PostgreSQL / pg personal finance application.
 
